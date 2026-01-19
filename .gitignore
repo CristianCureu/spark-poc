@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.DS_Store
+
+# Data + artifacts (never commit)
+data/
+*.zip
+*.npy
+*.index
+
+# Logs
+*.log

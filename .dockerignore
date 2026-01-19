@@ -1,0 +1,6 @@
+data/
+pubmed-200k-rtc.zip
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
